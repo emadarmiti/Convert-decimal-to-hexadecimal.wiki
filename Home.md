@@ -1,1 +1,1 @@
-#This is a c++ program to convert decimal numbers to binary numbers.
+#This is a c++ program to convert decimal numbers to hexadecimal numbers.
